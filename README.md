@@ -1,0 +1,2 @@
+# iceQRweb
+TypeInfo-GetInfoOnSeperateWeb
